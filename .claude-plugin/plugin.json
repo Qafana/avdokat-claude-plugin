@@ -1,14 +1,18 @@
 {
   "name": "avdokat",
   "version": "1.0.0",
-  "description": "Legal research in the law of Bosnia and Herzegovina for lawyers: the exact articles in force on a date, their official gazette, version history, a citation check and document templates.",
+  "description": "Legal research in the law of Bosnia and Herzegovina for lawyers: the exact articles in force on a date, their official gazette, version history, a citation check and document templates. / Pravna pretraga propisa Bosne i Hercegovine za advokate: tačni članovi na snazi na određeni dan, njihovo službeno glasilo, historija izmjena, provjera citata i obrasci.",
   "author": {
     "name": "Qafana d.o.o.",
     "email": "info@avdokat.com",
     "url": "https://avdokat.com"
   },
   "homepage": "https://avdokat.com/ai",
+  "documentationUrl": "https://avdokat.com/ai",
+  "supportUrl": "https://avdokat.com/ai#pomoc",
+  "repository": "https://github.com/Qafana/avdokat-claude-plugin",
   "privacyPolicyUrl": "https://avdokat.com/privatnost",
+  "termsOfServiceUrl": "https://avdokat.com/uslovi",
   "license": "MIT",
   "keywords": [
     "law",

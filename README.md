@@ -20,3 +20,28 @@ You connect with your Avdokat account: sign in and allow access („Dozvolite“
 - Support: info@avdokat.com
 
 Publisher: Qafana d.o.o. Ovo nije pravni savjet: this is not legal advice.
+
+---
+
+# Avdokat za Claude
+
+Avdokat daje Claudeu propise Bosne i Hercegovine član po član, onakve kakvi su važili na određeni
+dan: tekst na snazi na taj dan, službeno glasilo iz kojeg potiče, historiju izmjena svakog člana,
+provjeru citata i obrasce. Napravljen je za advokate.
+
+Ovaj plugin sadrži:
+
+- Avdokat konektor (`.mcp.json`): `https://avdokat.com/mcp`, pet alata koji samo čitaju
+  (`search_law`, `read_article`, `article_history`, `check_citations`, `find_template`);
+- vještinu `pravna-pretraga-bih`: pretraga bosanskim pravnim izrazima, jasna nadležnost i datum,
+  citiranje samo onoga što je alat vratio, provjera citata prije odgovora, pošteno „nema propisa“,
+  nikad pravo BiH iz sjećanja, i na kraju „Ovo nije pravni savjet.“
+
+Povezujete se svojim Avdokat računom: prijavite se i dozvolite pristup („Dozvolite“).
+
+- Kako se povezati, šta čuvamo, kako prekinuti vezu: https://avdokat.com/ai
+- Privatnost: https://avdokat.com/privatnost
+- Uslovi korištenja: https://avdokat.com/uslovi
+- Podrška: info@avdokat.com
+
+Izdavač: Qafana d.o.o. Ovo nije pravni savjet.
