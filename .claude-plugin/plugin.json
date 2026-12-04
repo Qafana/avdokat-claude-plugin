@@ -1,0 +1,23 @@
+{
+  "name": "avdokat",
+  "version": "1.0.0",
+  "description": "Legal research in the law of Bosnia and Herzegovina for lawyers: the exact articles in force on a date, their official gazette, version history, a citation check and document templates.",
+  "author": {
+    "name": "Qafana d.o.o.",
+    "email": "info@avdokat.com",
+    "url": "https://avdokat.com"
+  },
+  "homepage": "https://avdokat.com/ai",
+  "privacyPolicyUrl": "https://avdokat.com/privatnost",
+  "license": "MIT",
+  "keywords": [
+    "law",
+    "legal research",
+    "Bosnia and Herzegovina",
+    "BiH",
+    "citations",
+    "zakon",
+    "propisi",
+    "advokat"
+  ]
+}

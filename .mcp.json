@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "avdokat": {
+      "type": "http",
+      "url": "https://avdokat.com/mcp"
+    }
+  }
+}
