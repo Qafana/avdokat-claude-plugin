@@ -1,7 +1,7 @@
 {
   "name": "avdokat",
-  "version": "1.2.0",
-  "description": "Legal research in the law of Bosnia and Herzegovina for lawyers: the exact articles in force on a date, their official gazette, version history, a citation check and document templates. / Pravna pretraga propisa Bosne i Hercegovine za advokate: tačni članovi na snazi na određeni dan, njihovo službeno glasilo, historija izmjena, provjera citata i obrasci.",
+  "version": "1.3.0",
+  "description": "The law of Bosnia and Herzegovina for lawyers: the exact articles in force on a date, their official gazette, version history and a citation check, court decisions, document templates, official forms and your own cases on Avdokat. / Propisi Bosne i Hercegovine za advokate: tačni članovi na snazi na određeni dan, njihovo službeno glasilo, historija izmjena i provjera citata, sudska praksa, modeli dokumenata, službeni obrasci i vaši predmeti na Avdokatu.",
   "author": {
     "name": "Qafana d.o.o.",
     "email": "info@avdokat.com",
@@ -20,8 +20,12 @@
     "Bosnia and Herzegovina",
     "BiH",
     "citations",
+    "case law",
+    "official forms",
     "zakon",
     "propisi",
+    "sudska praksa",
+    "službeni obrasci",
     "advokat"
   ]
 }
