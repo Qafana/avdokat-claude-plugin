@@ -36,16 +36,17 @@ Your cases (predmeti):
 - `add_case_details`: adds parties, facts, deadlines and hearings (saves);
 - `update_case_details`: changes one item; the earlier value stays visible in the case (saves);
 - `compute_deadline`: counts the last day of a deadline and names the article it is counted by, or says that it
-  has none (reads).
+  has none; religious holidays are not taken into account (reads).
 
 Your documents:
 
 - `save_document`: saves a text Claude drafted into a case, or among your documents without a case (saves);
 - `get_document`: the text of one of your stored documents (reads).
 
-Official forms, as the gazettes print them:
+Official forms, as the gazettes print them (a small collection so far):
 
-- `find_official_form`: the form, who asks for it, since when it applies, its fields and the blank PDF (reads);
+- `find_official_form`: the form, the office it goes to, the act that requires it, since when it applies, its
+  fields and the blank PDF (reads);
 - `fill_official_form`: fills it in with what you gave, keeps it in your account and returns a link to the PDF.
   You check it, sign it and hand it in (saves).
 
@@ -153,16 +154,18 @@ Vaši predmeti:
 - `add_case_note`: dodaje bilješku s datumom (čuva);
 - `add_case_details`: dodaje stranke, podatke, rokove i ročišta (čuva);
 - `update_case_details`: mijenja jednu stavku; ranija vrijednost ostaje vidljiva u predmetu (čuva);
-- `compute_deadline`: računa posljednji dan roka i navodi član po kojem se računa, ili kaže da ga nema (čita).
+- `compute_deadline`: računa posljednji dan roka i navodi član po kojem se računa, ili kaže da ga nema; vjerski
+  praznici nisu uračunati (čita).
 
 Vaši dokumenti:
 
 - `save_document`: čuva tekst koji je Claude pripremio, u predmet ili među dokumente bez predmeta (čuva);
 - `get_document`: tekst jednog vašeg sačuvanog dokumenta (čita).
 
-Službeni obrasci, kako su odštampani u službenim glasilima:
+Službeni obrasci, kako su odštampani u službenim glasilima (zbirka je zasad mala):
 
-- `find_official_form`: obrazac, ko ga traži, od kada važi, koja polja ima i prazan PDF (čita);
+- `find_official_form`: obrazac, ured kojem se predaje, propis koji ga traži, od kada važi, koja polja ima i
+  prazan PDF (čita);
 - `fill_official_form`: popunjava ga podacima koje ste dali, čuva ga na vašem nalogu i daje link na PDF.
   Vi ga provjeravate, potpisujete i predajete (čuva).
 

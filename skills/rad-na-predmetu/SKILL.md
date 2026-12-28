@@ -68,5 +68,5 @@ chat goes on in the next. Two more find an official form and fill it in.
 | `compute_deadline` | the last day of a deadline counted under Avdokat's rules, with its legal basis; it saves nothing |
 | `save_document` | a document you drafted (a submission, a letter, a summary) saved as text into a predmet or the lawyer's document inbox; the reply gives its id and link |
 | `get_document` | the text of one of the lawyer's stored documents by its id (from `open_case`, `save_document` or its own list), in parts when long |
-| `find_official_form` | an official form (službeni obrazac) printed in a gazette: what it is for, who orders it, its fields and the blank PDF |
+| `find_official_form` | an official form (službeni obrazac) printed in a gazette: what it is for, the office it goes to, the act that orders it, its fields and the blank PDF |
 | `fill_official_form` | that form filled in with the values the user gave, saved to her account, with a link to the PDF; it never signs and never hands it in |

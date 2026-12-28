@@ -53,7 +53,7 @@ hand in an official form (službeni obrazac), use the skill `rad-na-predmetu` to
    with the request as a sentence in Bosnian („Treba mi opomena pred tužbu“), not a bare noun. It
    returns the template's title, kind, jurisdiction and governing articles, never the template text.
    The page on Avdokat's website where it is filled in comes only for accounts that have the template library;
-   otherwise the result says the template cannot be opened from this account. Say so, and never
+   without it `fill_url` is null: say that the result gave no page to fill it in, and never
    offer a link the result did not give. A form the law prescribes and a gazette prints (an application, a
    notice to an office) is not a template: find it with `find_official_form` (skill `rad-na-predmetu`).
 9. **Court decisions (sudska praksa).** When the user asks for case law, a court's position or how
