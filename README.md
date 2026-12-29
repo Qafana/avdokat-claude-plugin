@@ -7,7 +7,7 @@ Claude writes the reply, and the articles in it come from Avdokat.
 
 ## What is inside
 
-The Avdokat connector, `https://avdokat.com/mcp`, with eighteen tools. Twelve only read. Six save to your own
+The Avdokat connector, `https://avdokat.com/mcp`, with nineteen tools. Twelve only read. Seven save to your own
 Avdokat account; the skills tell Claude to use those only when you ask or agree. No tool deletes anything.
 
 The law (these only read):
@@ -30,11 +30,13 @@ Court decisions (these only read; a decision is never the text of the law):
 Your cases (predmeti):
 
 - `find_cases`: your case by a party's name, its own name, the court or the case number (reads);
-- `open_case`: its parties, facts, open deadlines, hearings, latest notes and the names of its documents (reads);
+- `open_case`: its parties, facts, open deadlines, hearings, latest notes, the names of its documents and the
+  articles tied to it (reads);
 - `create_case`: opens a new case (saves);
 - `add_case_note`: adds a dated note (saves);
 - `add_case_details`: adds parties, facts, deadlines and hearings (saves);
 - `update_case_details`: changes one item; the earlier value stays visible in the case (saves);
+- `add_case_law`: ties an article to a case, with the day it is read on (saves);
 - `compute_deadline`: counts the last day of a deadline and names the article it is counted by, or says that it
   has none; religious holidays are not taken into account (reads).
 
@@ -64,7 +66,7 @@ An Avdokat account. Opening one is free and needs no card: https://avdokat.com/r
 
 When you connect, sign in (e-mail and password, or Google) and allow access („Dozvolite“).
 
-Every plan has all eighteen tools. The plans differ in how much you can use:
+Every plan has all nineteen tools. The plans differ in how much you can use:
 
 | | Besplatno (free) | Osnovni | Pro, and Kancelarija per lawyer |
 |---|---|---|---|
@@ -128,7 +130,7 @@ njemu dolaze iz Avdokata.
 
 ## Šta sadrži
 
-Avdokat konektor, `https://avdokat.com/mcp`, s osamnaest alata. Dvanaest samo čita. Šest čuva podatke na vašem
+Avdokat konektor, `https://avdokat.com/mcp`, s devetnaest alata. Dvanaest samo čita. Sedam čuva podatke na vašem
 Avdokat nalogu; vještine kažu Claudeu da ih koristi samo kad to tražite ili odobrite. Nijedan alat ništa ne briše.
 
 Propisi (ovi alati samo čitaju):
@@ -149,11 +151,13 @@ Sudska praksa (ovi alati samo čitaju; odluka nikad nije tekst propisa):
 Vaši predmeti:
 
 - `find_cases`: vaš predmet po imenu stranke, nazivu, sudu ili broju predmeta (čita);
-- `open_case`: stranke, podaci, otvoreni rokovi, ročišta, zadnje bilješke i nazivi dokumenata (čita);
+- `open_case`: stranke, podaci, otvoreni rokovi, ročišta, zadnje bilješke, nazivi dokumenata i članovi propisa
+  dodani u predmet (čita);
 - `create_case`: otvara novi predmet (čuva);
 - `add_case_note`: dodaje bilješku s datumom (čuva);
 - `add_case_details`: dodaje stranke, podatke, rokove i ročišta (čuva);
 - `update_case_details`: mijenja jednu stavku; ranija vrijednost ostaje vidljiva u predmetu (čuva);
+- `add_case_law`: dodaje u predmet član propisa, s danom na koji se čita (čuva);
 - `compute_deadline`: računa posljednji dan roka i navodi član po kojem se računa, ili kaže da ga nema; vjerski
   praznici nisu uračunati (čita).
 
@@ -183,7 +187,7 @@ Avdokat nalog. Otvara se besplatno i bez kartice: https://avdokat.com/registraci
 
 Pri povezivanju se prijavite (e-pošta i lozinka, ili Google) i potvrdite pristup klikom na „Dozvolite“.
 
-Svaki plan ima svih osamnaest alata. Planovi se razlikuju po tome koliko ih možete koristiti:
+Svaki plan ima svih devetnaest alata. Planovi se razlikuju po tome koliko ih možete koristiti:
 
 | | Besplatno | Osnovni | Pro, i Kancelarija po advokatu |
 |---|---|---|---|
