@@ -66,6 +66,11 @@ An Avdokat account. Opening one is free and needs no card: https://avdokat.com/r
 
 When you connect, sign in (e-mail and password, or Google) and allow access („Dozvolite“).
 
+Avdokat answers Claude and ChatGPT only, from their own servers. In Claude Code it therefore works as a connector of
+your Claude account: connect it once in Claude (https://avdokat.com/ai) and sign in to Claude Code with the same
+account. A connection made directly from your computer (`claude mcp add`) is refused. If Claude Code still tries the
+plugin's own connection, turn that one off with `/mcp disable plugin:avdokat:avdokat`.
+
 Every plan has all nineteen tools. The plans differ in how much you can use:
 
 | | Besplatno (free) | Osnovni | Pro, and Kancelarija per lawyer |
@@ -76,9 +81,10 @@ Every plan has all nineteen tools. The plans differ in how much you can use:
 | Room for documents | 100 MB | 2 GB | 20 GB |
 | Documents Claude saves in a month | 3 | no limit | no limit |
 
-A search that finds nothing is not counted. Checking citations, court decisions, finding a form, opening a
-case, reading a document and counting a deadline have no daily limit. Saves have one daily limit, the same on
-every plan. Prices: https://avdokat.com/cijene
+A search that finds nothing is not counted. Checking citations, finding a form, opening a case, reading a
+document and counting a deadline have no daily limit. Court decisions: up to 1,000 searches and reads a day, and the
+full text of up to 30 different decisions a day on the free plan, 150 on a paid one. Saves have one daily limit, the
+same on every plan. Prices: https://avdokat.com/cijene
 
 ## Examples
 
@@ -187,6 +193,11 @@ Avdokat nalog. Otvara se besplatno i bez kartice: https://avdokat.com/registraci
 
 Pri povezivanju se prijavite (e-pošta i lozinka, ili Google) i potvrdite pristup klikom na „Dozvolite“.
 
+Avdokat odgovara samo Claudeu i ChatGPT-u, s njihovih servera. U Claude Codeu zato radi kao konektor vašeg Claude
+naloga: povežite ga jednom u Claudeu (https://avdokat.com/ai) i prijavite se u Claude Code istim nalogom. Veza
+napravljena direktno s vašeg računara (`claude mcp add`) se odbija. Ako Claude Code i dalje pokušava vezu iz samog
+plugina, isključite je naredbom `/mcp disable plugin:avdokat:avdokat`.
+
 Svaki plan ima svih devetnaest alata. Planovi se razlikuju po tome koliko ih možete koristiti:
 
 | | Besplatno | Osnovni | Pro, i Kancelarija po advokatu |
@@ -197,9 +208,10 @@ Svaki plan ima svih devetnaest alata. Planovi se razlikuju po tome koliko ih mo�
 | Prostor za dokumente | 100 MB | 2 GB | 20 GB |
 | Dokumenti koje Claude sačuva mjesečno | 3 | bez ograničenja | bez ograničenja |
 
-Pretraga koja ništa ne nađe se ne broji. Provjera citata, sudska praksa, pretraga službenih obrazaca, otvaranje
-predmeta, čitanje dokumenta i izračun roka nemaju dnevni limit. Za čuvanje postoji jedan dnevni limit, isti u
-svakom planu. Cijene: https://avdokat.com/cijene
+Pretraga koja ništa ne nađe se ne broji. Provjera citata, pretraga službenih obrazaca, otvaranje predmeta,
+čitanje dokumenta i izračun roka nemaju dnevni limit. Sudska praksa: do 1.000 pretraga i čitanja dnevno, a cijeli
+tekst do 30 različitih odluka dnevno uz besplatan nalog i do 150 uz plaćeni plan. Za čuvanje postoji jedan dnevni
+limit, isti u svakom planu. Cijene: https://avdokat.com/cijene
 
 ## Primjeri
 
